@@ -384,7 +384,8 @@
   <rect x="842.2" y="234.8" width="29.0" height="29.0" rx="6.5" fill="#F2E4C6" stroke="#1A1A1A" stroke-opacity="0.12" stroke-width="0.9"/>
   <rect x="842.2" y="267.0" width="29.0" height="29.0" rx="6.5" fill="#D4ECCF" stroke="#1A1A1A" stroke-opacity="0.55" stroke-width="1.25" class="cell-glow" style="--delay:2.88s"/>
   <rect x="842.2" y="299.2" width="29.0" height="29.0" rx="6.5" fill="#9BD896" stroke="#1A1A1A" stroke-opacity="0.55" stroke-width="1.25" class="cell-glow" style="--delay:2.88s"/>
-  <rect x="875.0" y="106.0" width="29.0" height="29.0" rx="6.5" fill="#F2E4C6" stroke="#1A1A1A" stroke-width="2.2" class="today-pulse"/>
+  <rect x="875.0" y="106.0" width="29.0" height="29.0" rx="6.5" fill="#F2E4C6" stroke="#1A1A1A" stroke-opacity="0.12" stroke-width="0.9"/>
+  <rect x="875.0" y="138.2" width="29.0" height="29.0" rx="6.5" fill="#F2E4C6" stroke="#1A1A1A" stroke-width="2.2" class="today-pulse"/>
   <text x="69.5" y="125.0" fill="#1A1A1A" font-size="12.5" font-weight="800" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" text-anchor="middle">1</text>
   <text x="69.5" y="157.2" fill="#1A1A1A" font-size="12.5" font-weight="800" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" text-anchor="middle">1</text>
   <text x="69.5" y="189.4" fill="#9C917F" font-size="12.5" font-weight="500" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" text-anchor="middle">0</text>
@@ -561,6 +562,7 @@
   <text x="856.7" y="286.0" fill="#1A1A1A" font-size="12.5" font-weight="800" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" text-anchor="middle">1</text>
   <text x="856.7" y="318.2" fill="#1A1A1A" font-size="12.5" font-weight="800" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" text-anchor="middle">10</text>
   <text x="889.5" y="125.0" fill="#9C917F" font-size="12.5" font-weight="500" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" text-anchor="middle">0</text>
+  <text x="889.5" y="157.2" fill="#9C917F" font-size="12.5" font-weight="500" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" text-anchor="middle">0</text>
   <text x="55.0" y="350.0" fill="#6B6356" font-size="16.5" font-weight="700" font-family="'Patrick Hand', 'Segoe Print', 'Bradley Hand', Chilanka, cursive, sans-serif" text-anchor="start" letter-spacing="0.2">contributions per day</text>
   <text x="906.0" y="350.0" fill="#6B6356" font-size="16" font-weight="700" font-family="'Patrick Hand', 'Segoe Print', 'Bradley Hand', Chilanka, cursive, sans-serif" text-anchor="end" letter-spacing="0.2">More</text>
   <rect x="761.4" y="337.0" width="15" height="15" rx="4" fill="#F2E4C6" stroke="#1A1A1A" stroke-opacity="0.22" stroke-width="1.15"/>
