@@ -1,6 +1,6 @@
 {
   "username": "fazal-e-haq",
-  "today": "2026-12-28",
+  "today": "2026-12-29",
   "since_year": 2025,
   "source": "graphql",
   "public_repos": 24,
@@ -8,11 +8,11 @@
   "stars": 7,
   "downloads": 0,
   "active_days": 197,
-  "last_year": 649,
+  "last_year": 648,
   "all_time": 666,
   "current_streak": {
-    "days": 1,
-    "start": "2026-12-27"
+    "days": 0,
+    "start": ""
   },
   "longest_streak": {
     "days": 49,
@@ -747,6 +747,7 @@
     "2026-12-25": 0,
     "2026-12-26": 0,
     "2026-12-27": 2,
-    "2026-12-28": 0
+    "2026-12-28": 0,
+    "2026-12-29": 0
   }
 }
